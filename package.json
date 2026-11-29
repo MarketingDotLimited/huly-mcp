@@ -201,6 +201,6 @@
     "tar-stream": "^3.2.0",
     "tsx": "^4.21.0",
     "typescript-compiler-api": "npm:typescript@^5.9.3",
-    "vitest": "4.1.10"
+    "vitest": "4.1.11"
   }
 }
